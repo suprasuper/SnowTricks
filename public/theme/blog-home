@@ -1,0 +1,3 @@
+node_modules/startbootstrap-blog-home/dist/css/styles.css  -> public/theme/blog-home/css/styles.css
+node_modules/startbootstrap-blog-home/dist/js/scripts.js   -> public/theme/blog-home/js/scripts.js
+node_modules/startbootstrap-blog-home/dist/assets/         -> public/theme/blog-home/assets/
