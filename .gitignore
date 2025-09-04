@@ -1,0 +1,10 @@
+/var/
+/vendor/
+/node_modules/
+/public/bundles/
+/.env.local
+.env.*.local
+/logs/
+/cache/
+/composer.lock
+/package-lock.json
